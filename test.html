@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    //Q:1
+
+JavaScript ek programming language hai jo websites ko interactive banati hai.
+Is se button click, form check, alert message waghera kaam hotay hain.
+Role: Web page ko dynamic banana (sirf design nahi, kaam bhi karwana).
+
+//Q:2
+
+Variable ek dabba hota hai jisme data store kiya jata hai.
+
+
+let name = "Ali";
+
+//Q:3
+
+var: purana tareeqa, ab kam use hota hai
+
+let: value change ho sakti hai
+
+const: value change nahi ho sakti
+
+Example:
+
+let age = 20;
+const pi = 3.14;
+
+//Q:4
+
+Data type batati hai ke data kis qisam ka hai.
+
+String – text
+
+let name = "Ali";
+
+
+Number – number
+
+let age = 25;
+
+
+Boolean – true/false
+
+let isStudent = true;
+
+
+Array – list
+
+let fruits = ["Apple", "Mango"];
+
+//Q:5
+
+Primitive: simple data (string, number, boolean)
+
+Non-Primitive: complex data (array, object)
+
+Example:
+
+let x = 10;        // Primitive
+let arr = [1,2];  // Non-Primitive
+
+//Q:6
+
+Operators operations karne ke liye use hotay hain.
+
+Addition (+)
+
+let a = 5 + 3;
+
+
+Subtraction (-)
+
+let b = 10 - 4;
+
+
+Multiplication (*)
+
+let c = 2 * 3;
+//Q:7
+
+6== "6"   // true
+5 === "5"  // false
+//Q:8
+let age = 18;
+if(age >= 18){
+  console.log("Adult");
+}else{
+  console.log("Child");
+}
+
+//Q:9
+
+let day = 1;
+switch(day){
+  case 1:
+    console.log("Monday");
+    break;
+  case 2:
+    console.log("Tuesday");
+    break;
+}
+
+//Q:10
+
+if else zyada flexible hoti hai
+
+switch case tab use hoti hai jab fixed options hon
+
+
+27. splice()
+let names = ["Ali", "Ahmed", "Sara"];
+names.splice(1, 1);
+console.log(names);
+
+28. forEach()
+let po = ["Ali", "Ahmed", "Sara", "Zoya"];
+
+po.forEach(function(item){
+  if(item.length > 3){
+    console.log(item);
+  }
+});
+
+29. filter()
+let nums = [45, 60, 30, 90, 55];
+
+let result = nums.filter(n => n > 50);
+console.log(result);
+
+30. map()
+let nums = [10, 20, 30];
+
+let newNums = nums.map(n => n + 10);
+console.log(newNums);
+
+31. Two arrays combine karo (spread + concat)
+
+Spread operator:
+
+let a = ["A","B"];
+let b = ["C","D"];
+
+let c = [...a, ...b];
+console.log(c);
+
+
+concat():
+
+let c2 = a.concat(b);
+console.log(c2);
+
+32. Destructuring – first aur last element
+let arr = [10, 20, 30, 40];
+
+let [first, , , last] = arr;
+console.log(first, last);
+
+33. Predict output
+let arr = [1,2,3];
+let copy = arr;
+
+copy.push(4);
+console.log(arr);
+
+
+Output:
+
+[1, 2, 3, 4]
+
+
+👉 Kyun ke dono same array ko point kar rahe hain.
+
+34. Array reverse + string with "-"
+let arr = [1,2,3,4];
+
+let result = arr.reverse().join("-");
+console.log(result);
+
+35. Students array changes
+let students = ["Ali", "Ahmed", "Sara", "Hina"];
+
+students.splice(1,1);      // Ahmed remove
+students.unshift("Zoya"); // start mein add
+
+console.log(students);
+
+Section 7 – Logical (Simple)
+36. 1 se 50 tak prime numbers
+function primes(){
+  for(let n=2;n<=50;n++){
+    let prime = true;
+    for(let i=2;i<n;i++){
+      if(n % i === 0){
+        prime = false;
+      }
+    }
+    if(prime){
+      console.log(n);
+    }
+  }
+}
+primes();
+
+37. marks array – pass/fail (map)
+let marks = [30,60,80,45,90];
+
+let result = marks.map(m => m >= 50 ? "Pass" : "Fail");
+console.log(result);
+
+38. Predict output (setTimeout)
+for(let i=1;i<=3;i++){
+  setTimeout(() => console.log(i), 1000);
+}
+
+
+Output (1 sec baad):
+
+1
+2
+3
+
+
+👉 let block scope hota hai.
+
+39. for...in arrays ke liye kyun acha nahi
+
+index return karta hai value nahi
+
+array order issue ho sakta hai
+
+Better option:
+
+for(let item of arr){
+  console.log(item);
+}
+
+40. 1–20 numbers with even/odd
+for(let i=1;i<=20;i++){
+  if(i % 2 === 0){
+    console.log(i + " Even");
+  }else{
+    console.log(i + " Odd");
+  }
+}
+    </script>
+</body>
+</html>
